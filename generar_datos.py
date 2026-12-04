@@ -11,9 +11,14 @@ AVISOS = []
 def aviso(t):
     AVISOS.append(t); print('AVISO:', t)
 
+def _n(s):
+    """Nombre en minúsculas, sin tildes y con espacios, guiones y guiones bajos tratados igual."""
+    s = ''.join(c for c in unicodedata.normalize('NFD', s) if unicodedata.category(c) != 'Mn')
+    return re.sub(r'[\s_\-]+', ' ', s.lower()).strip()
+
 def buscar_excel(clave, descripcion):
     """Elige el Excel más reciente de cada base (por la fecha escrita en el nombre; si no hay, por orden alfabético)."""
-    c = [f for f in glob.glob('*.xlsx') if not os.path.basename(f).startswith('~$') and clave(os.path.basename(f))]
+    c = [f for f in glob.glob('*.xlsx') if not os.path.basename(f).startswith('~$') and clave(_n(os.path.basename(f)))]
     if not c:
         sys.exit('ERROR: no encuentro el Excel de ' + descripcion + ' en esta carpeta.')
     def fecha(f):
@@ -26,9 +31,9 @@ def buscar_excel(clave, descripcion):
     if len(c) > 1: aviso(f'Hay {len(c)} archivos de {descripcion}; uso el más reciente: {os.path.basename(c[-1])}')
     return c[-1]
 
-F49 = buscar_excel(lambda n: 'DS49' in n, 'DS49 (Seleccionados_DS49...)')
-F19 = buscar_excel(lambda n: n.lower().startswith('seleccionados_ohiggins'), 'DS19 (Seleccionados_ohiggins...)')
-FSI = buscar_excel(lambda n: 'sin_inicio' in n.lower(), 'sin inicio y término (Proyectos_sin_inicio...)')
+F49 = buscar_excel(lambda n: 'ds49' in n, 'DS49 (Seleccionados_DS49...)')
+F19 = buscar_excel(lambda n: n.startswith('seleccionados o') and 'ds49' not in n and 'higgins' in n, 'DS19 (Seleccionados_ohiggins...)')
+FSI = buscar_excel(lambda n: 'sin inicio' in n, 'sin inicio y término (Proyectos_sin_inicio...)')
 print('Usando:', F49, '|', F19, '|', FSI)
 
 def strip_acc(s):
