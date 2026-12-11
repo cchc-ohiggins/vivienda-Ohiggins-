@@ -1,25 +1,25 @@
-Datos al 2026-12-04
+Datos al 2026-12-11
 DS49: 35 proyectos, 3211 viviendas, 2461 familias, 52 selecciones
 DS19: 56 proyectos en nóminas
 Sin inicio: 15 | Próximos a término: 10
 Archivos usados: Seleccionados DS49 - Llamados DS10_20261201.xlsx | Seleccionados_ohiggins.xlsx | Proyectos_sin_inicio_y_termino_OHiggins_19-11-2026.xlsx
 
 CORRECCIONES aplicadas frente a los Excel (nombres, entidades, comunas):
-  - Los Boldos | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
   - Samuel Román Rojas II | viviendas | 159 | 150
+  - Condominio O'Higgins | viviendas | 215 | 219
   - San Ramón | viviendas | 286 | 296
+  - Los Boldos | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
   - Condominio Parque Los Castaños | nombre | Condominio Parque los Castaños, Et II | Condominio Parque Los Castaños
-  - Valles de Rengo III Etapa 2 | nombre | Valles de Rengo Etapa 2 | Valles de Rengo III Etapa 2
-  - Condominio Parque Pehuén IV | entidad | Inmobiliria Monte San Lorenzo | Inmobiliaria Monte San Lorenzo SpA
+  - La Vendimia | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
+  - La Vendimia | comuna | Rancagua | Nancagua
   - Condominio Nueva Champagnat | nombre | Condominio Nueva Champañat | Condominio Nueva Champagnat
-  - Valles de Rengo III Etapa 2 | entidad | Desarrollo Inmobiliario Cub Catalina Cy S.a | Desarrollo Inmobiliario Club Catalina PY S.A.
+  - Barrio Pinares V | entidad | Inmobiliria Pocuro Centro SpA | Inmobiliaria Pocuro Centro SpA
+  - Valles de Rengo III Etapa 2 | nombre | Valles de Rengo Etapa 2 | Valles de Rengo III Etapa 2
+  - Condominio Asturias | entidad | Inmobiliria Vias Centro Español SpA | Inmobiliaria Vías Centro Español SpA
   - La Llanura | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
   - Samuel Román Rojas II | nombre | Samuel Román Rojas B | Samuel Román Rojas II
-  - La Vendimia | comuna | Rancagua | Nancagua
-  - Condominio Asturias | entidad | Inmobiliria Vias Centro Español SpA | Inmobiliaria Vías Centro Español SpA
-  - La Vendimia | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
-  - Condominio O'Higgins | viviendas | 215 | 219
-  - Barrio Pinares V | entidad | Inmobiliria Pocuro Centro SpA | Inmobiliaria Pocuro Centro SpA
+  - Valles de Rengo III Etapa 2 | entidad | Desarrollo Inmobiliario Cub Catalina Cy S.a | Desarrollo Inmobiliario Club Catalina PY S.A.
+  - Condominio Parque Pehuén IV | entidad | Inmobiliria Monte San Lorenzo | Inmobiliaria Monte San Lorenzo SpA
 
 AVISOS:
   - Proyecto «Santa Ana» aparece en adjudicaciones pero no en la hoja de proyectos; uso las viviendas de la hoja de adjudicaciones.
