@@ -498,14 +498,16 @@ q=urllib.parse.quote
 RES.update({1519:M+'2019/05/Resolucion-1519-EXENTA_14-NOV-2022.pdf',
  1761:M+'2026/03/Nominas-para-seleccion-2023-Res-1761.pdf',
  2064:M+'2026/03/Resex-2064-2023-D.O-18-12-2023.pdf',
- 'N2021':M+'2021/03/Nominas-Llamado-Nacional-2021-DS-19-Post-Apelaciones.pdf'})
+ 'N2021':M+'2021/03/Nominas-Llamado-Nacional-2021-DS-19-Post-Apelaciones.pdf',
+ 1991:'resoluciones/Res-Ex-1991-DS19-2026.pdf'})  # PDF propio en el repositorio (carpeta resoluciones)
 # --- DS49: resoluciones de selección con PDF oficial verificado
 U49={763:'2024/03/R-763.pdf',1138:'2024/03/R-1138.pdf',1450:'2024/03/R-1450.pdf',1601:'2024/03/R.-1601.pdf',2024:'2024/03/R-2024.pdf',
  272:'2024/03/R-272.pdf',248:'2024/03/R.-248.pdf',1209:'2025/03/R.-1209.pdf',1210:'2025/03/R.-1210.pdf',1568:'2025/03/R.-1568.pdf',
  2070:'2025/03/R.-2070.pdf',2068:'2025/03/R-2068.pdf',581:'2025/03/R-581.pdf',1343:'2025/03/R.-1343.pdf',1366:'2024/04/1366-R..pdf',
  186:'2024/03/Res-Ex-186-del-03-02-2025-Seleccion-Cierre-de-Diciembre-Llamado-Dos-Fases-RE-320-de-2024.pdf',
  1116:'2025/03/Res-Ex-1116-11-08-2025-Seleccion-Llamado-Dos-Fases-2025-cierre-mayo.pdf',
- 1352:'2025/03/Res-Ex-1352-de-24-09-2025-Modifica-Res-249-y-Seleccion-Llamado-Dos-Fases-2025-cierre-julio.pdf'}
+ 1352:'2025/03/Res-Ex-1352-de-24-09-2025-Modifica-Res-249-y-Seleccion-Llamado-Dos-Fases-2025-cierre-julio.pdf',
+ 1049:'2026/05/R-1049.pdf',1502:'2026/05/R-1502.pdf',1958:'2026/05/R-1958.pdf'}
 U49={k:M+q(v,safe='/.-_') for k,v in U49.items()}
 WEB=[('Baker','https://ibaker.cl'),('Pocuro','https://pocuro.cl'),('Inmobiliaria PY','https://py.cl'),('Club Catalina PY','https://py.cl'),('PY S.A.','https://py.cl')]
 
