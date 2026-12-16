@@ -5,26 +5,26 @@ Sin inicio: 15 | Próximos a término: 10
 Archivos usados: Seleccionados DS49 - Llamados DS10_20261201.xlsx | Seleccionados_ohiggins.xlsx | Proyectos_sin_inicio_y_termino_OHiggins_19-11-2026.xlsx
 
 CORRECCIONES aplicadas frente a los Excel (nombres, entidades, comunas):
-  - Condominio Parque Pehuén IV | entidad | Inmobiliria Monte San Lorenzo | Inmobiliaria Monte San Lorenzo SpA
-  - Los Boldos | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
-  - Condominio Nueva Champagnat | nombre | Condominio Nueva Champañat | Condominio Nueva Champagnat
-  - Samuel Román Rojas II | viviendas | 159 | 150
-  - Las Casas de Quinta II | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
-  - Lihuen III | nombre | Condominio Lihuen 3 | Lihuen III
-  - San Ramón | entidad | Inmobiliaria Gemco SpA | Inmobiliaria Gamero SpA
   - Valles de Rengo III Etapa 2 | nombre | Valles de Rengo Etapa 2 | Valles de Rengo III Etapa 2
-  - San Ramón | viviendas | 286 | 296
-  - La Vendimia | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
-  - La Llanura | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
-  - Escritor Antonio Skarmeta | entidad | Conavicoop | Conavicoop Sexta Región
-  - Condominio Los Acacios I | entidad | Inmobiliaria Brio 21 | Inmobiliaria Brio 21 - R6
-  - Condominio Asturias | entidad | Inmobiliria Vias Centro Español SpA | Inmobiliaria Vías Centro Español SpA
+  - Las Casas de Quinta II | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
   - Condominio Barrio Mauque | entidad | Inmobiliaria San Andrés Limitada - | Inmobiliaria San Andrés Ltda.
   - Condominio Parque Los Castaños | nombre | Condominio Parque los Castaños, Et II | Condominio Parque Los Castaños
-  - Samuel Román Rojas II | nombre | Samuel Román Rojas B | Samuel Román Rojas II
-  - Valles de Rengo III Etapa 2 | entidad | Desarrollo Inmobiliario Cub Catalina Cy S.a | Desarrollo Inmobiliario Club Catalina PY S.A.
-  - Barrio Pinares V | entidad | Inmobiliria Pocuro Centro SpA | Inmobiliaria Pocuro Centro SpA
+  - Condominio Parque Pehuén IV | entidad | Inmobiliria Monte San Lorenzo | Inmobiliaria Monte San Lorenzo SpA
+  - San Ramón | entidad | Inmobiliaria Gemco SpA | Inmobiliaria Gamero SpA
+  - Lihuen III | nombre | Condominio Lihuen 3 | Lihuen III
+  - Condominio Los Acacios I | entidad | Inmobiliaria Brio 21 | Inmobiliaria Brio 21 - R6
   - Condominio O'Higgins | viviendas | 215 | 219
+  - Valles de Rengo III Etapa 2 | entidad | Desarrollo Inmobiliario Cub Catalina Cy S.a | Desarrollo Inmobiliario Club Catalina PY S.A.
+  - Samuel Román Rojas II | viviendas | 159 | 150
+  - Barrio Pinares V | entidad | Inmobiliria Pocuro Centro SpA | Inmobiliaria Pocuro Centro SpA
+  - Escritor Antonio Skarmeta | entidad | Conavicoop | Conavicoop Sexta Región
+  - La Llanura | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
+  - Los Boldos | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
+  - Condominio Nueva Champagnat | nombre | Condominio Nueva Champañat | Condominio Nueva Champagnat
+  - Samuel Román Rojas II | nombre | Samuel Román Rojas B | Samuel Román Rojas II
+  - San Ramón | viviendas | 286 | 296
+  - Condominio Asturias | entidad | Inmobiliria Vias Centro Español SpA | Inmobiliaria Vías Centro Español SpA
+  - La Vendimia | entidad | Inmobiliaria Acacios Limitada | Inmobiliaria Acacios Ltda.
   - La Vendimia | comuna | Rancagua | Nancagua
 
 AVISOS:
