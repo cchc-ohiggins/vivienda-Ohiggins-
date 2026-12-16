@@ -211,7 +211,40 @@ OFICIAL = {   # código: (nombre, comuna, viviendas, entidad)  — nóminas ofic
  195662: ('Santa Ignacia del Abra', 'Requínoa', 154, 'Inmobiliaria Santa Ignacia SpA'),
  195765: ('Don David', 'Machalí', 96, 'Firenze Inmobiliaria SpA'),
  195842: ('Estación Graneros', 'Graneros', 149, 'IA Nueve SpA'),
+ # --- Res. Ex. 1991 (14-12-2026), llamado especial nacional 2026 DS19 (Int. 844)
+ 201288: ('Barrio Pinares VII', 'Rancagua', 154, 'Inmobiliaria Pocuro Centro SpA'),
+ 201245: ('Barrio Pinares VI', 'Rancagua', 185, 'Inmobiliaria Pocuro Centro SpA'),
+ 201316: ('Alto Trapiche', 'Rancagua', 252, 'Inmobiliaria San Ignacio SpA'),
+ 200650: ('Condominio Santa Ignacia de Rengo', 'Rengo', 72, 'Inmobiliaria Santa Ignacia SpA'),
+ 201271: ('Condominio Parque San José', 'San Fernando', 144, 'Constructora Malpo Ltda.'),
+ 201325: ('Las Mercedes II', 'Requínoa', 270, 'Inmobiliaria e Inversiones Baker SpA'),
+ 200439: ('Las Casas de Quinta II', 'Quinta de Tilcoco', 98, 'Inmobiliaria Acacios Ltda.'),
+ 201197: ('Alto Los Quilos', 'Machalí', 224, 'Inmobiliaria CDI Quillay SpA'),
+ 200782: ('Condominio Parque Mauque', 'Rancagua', 189, 'Inmobiliaria Monte San Lorenzo SpA'),
+ 201283: ('Condominio Barrio Mauque', 'Rancagua', 160, 'Inmobiliaria San Andrés Ltda.'),
+ 201321: ('Samuel Román Rojas II', 'Rancagua', 150, 'Inmobiliaria PY S.A.'),
+ 201178: ('Vista Cordillera', 'Rancagua', 260, 'Boetsch DO RM 6 SpA'),
+ 200612: ('Don David', 'Machalí', 96, 'Firenze Inmobiliaria SpA'),
+ 201330: ('Vive Graneros', 'Graneros', 149, 'IA Nueve SpA'),
+ 201053: ('Condominio Brisas del Valle', 'Rancagua', 160, 'Inmobiliaria y Constructora ICA26 SpA'),
+ 201191: ('Lihuen III', 'Rancagua', 225, 'Inmobiliaria Azapa SpA'),
+ 201182: ('Vista Valle', 'Rancagua', 288, 'Boetsch DO Sur Centro 1 SpA'),
+ 201348: ('Molino Baquedano', 'Rancagua', 292, 'Maestra Don Bernardo SpA'),
+ 201461: ('Condominio Los Acacios I', 'Rancagua', 216, 'Inmobiliaria Brio 21 - R6'),
+ 201165: ('Portal del Valle I', 'Rengo', 205, 'Constructora Malpo Ltda.'),
+ 201479: ('Escritor Antonio Skarmeta', 'Rengo', 164, 'Conavicoop Sexta Región'),
+ 201153: ('Santa Catalina II', 'San Fernando', 135, 'Constructora Malpo Ltda.'),
 }
+# Res. 1991: puntaje final y tipología publicados en la nómina (solo seleccionados y lista de espera)
+P1991 = {201288:(460,'Casa'),201245:(460,'Casa'),201316:(435,'Departamento'),200650:(440,'Casa'),201271:(330,'Departamento'),
+         201325:(440,'Casa'),200439:(420,'Casa'),201197:(400,'Departamento'),200782:(420,'Departamento'),201283:(420,'Departamento'),
+         201321:(370,'Departamento'),201178:(260,'Departamento'),200612:(400,'Departamento'),201330:(360,'Casa')}
+# Res. 1991, art. 1°: proyectos a los que se exime de requisitos
+EXEN1991 = {'BARRIO PINARES VII': 'La Res. 1991 lo exime de un requisito del Art. 10 N° 4 del DS19 (letra G: distancia a vía de servicio).',
+            'LAS MERCEDES II': 'La Res. 1991 lo exime de dos requisitos del Art. 10 del DS19: estar dentro del límite urbano (N° 2) y la factibilidad sanitaria (N° 3).',
+            'LAS CASAS DE QUINTA II': 'La Res. 1991 lo exime de dos requisitos del Art. 10 del DS19: estar dentro del límite urbano (N° 2) y la factibilidad sanitaria (N° 3).'}
+NOTA1991 = {'VIVE GRANEROS': 'Misma comuna, entidad y N° de viviendas (149) que «Estación Graneros» (código 195842, no seleccionado en la Res. 626). Podría ser el mismo proyecto con otro nombre; la nómina no lo dice, así que se muestran por separado.',
+            'SAMUEL ROMAN ROJAS II': 'Ya había sido seleccionado en 2024 (Res. 1592, código 185009). En la Res. 1991 figura en lista de espera con otro código (201321); la base no permite saber si la selección de 2024 sigue vigente.'}
 # nombre en tu base (normalizado) -> proyecto canónico (clave) y código de referencia
 NAME2PROJ = {   # key canónica: (nombre mostrado, código más reciente conocido)
  'PARQUE LOS CASTANOS': ('Condominio Parque Los Castaños', 185245), 'PARQUE LOS CASTANOS ET II': ('Condominio Parque Los Castaños', 185245),
@@ -236,15 +269,25 @@ NAME2PROJ = {   # key canónica: (nombre mostrado, código más reciente conocid
  'MIRADOR EL AGUILA ETAPA 1': ('Mirador El Águila Etapa 1', 191238), 'MIRADOR EL AGUILA ETAPA 2': ('Mirador El Águila Etapa 2', 191240),
  'LAS MERCEDES I': ('Las Mercedes I', 195735), 'GRANEROS LOTE 2A ETAPA 1': ('Graneros Lote 2A Etapa 1', 195706), 'LA VENDIMIA': ('La Vendimia', 195645),
  'CORREGIDOR ALVARO DE VILAGRA': ('Condominio Corregidor Álvaro de Vilagra', None),
+ # Res. 1991
+ 'BARRIO PINARES VII': ('Barrio Pinares VII', 201288), 'BARRIO PINARES VI': ('Barrio Pinares VI', 201245), 'ALTO TRAPICHE': ('Alto Trapiche', 201316),
+ 'SANTA IGNACIA DE RENGO': ('Condominio Santa Ignacia de Rengo', 200650), 'PARQUE SAN JOSE': ('Condominio Parque San José', 201271),
+ 'LAS MERCEDES II': ('Las Mercedes II', 201325), 'LAS CASAS DE QUINTA II': ('Las Casas de Quinta II', 200439), 'ALTO LOS QUILOS': ('Alto Los Quilos', 201197),
+ 'PARQUE MAUQUE': ('Condominio Parque Mauque', 200782), 'BARRIO MAUQUE': ('Condominio Barrio Mauque', 201283),
+ 'SAMUEL ROMAN ROJAS II': ('Samuel Román Rojas II', 201321), 'VISTA CORDILLERA': ('Vista Cordillera', 201178), 'DON DAVID': ('Don David', 200612),
+ 'VIVE GRANEROS': ('Vive Graneros', 201330), 'BRISAS DEL VALLE': ('Condominio Brisas del Valle', 201053),
+ 'LIHUEN 3': ('Lihuen III', 201191), 'VISTA VALLE': ('Vista Valle', 201182), 'MOLINO BAQUEDANO': ('Molino Baquedano', 201348),
+ 'LOS ACACIOS I': ('Condominio Los Acacios I', 201461), 'PORTAL DEL VALLE I': ('Portal del Valle I', 201165),
+ 'ESCRITOR ANTONIO SKARMETA': ('Escritor Antonio Skarmeta', 201479), 'SANTA CATALINA II': ('Santa Catalina II', 201153),
 }
 UNNAMED626 = {256: 195620, 184: 195646, 225: 195785, 154: 195662, 96: 195765, 149: 195842}
 
 wb = openpyxl.load_workbook(F19, data_only=True)
 ws = wb.worksheets[0]
 ev19 = []
-for i, r in enumerate(ws.iter_rows(min_row=5, max_row=63, values_only=True)):
+for i, r in enumerate(ws.iter_rows(min_row=5, max_row=ws.max_row, values_only=True)):
     empresa, nombre, estado, com, cant, anio, nres, fecha, desc, link = r[1:11]
-    if not nombre: continue
+    if not nombre or not estado or cant in (None, ''): continue
     m = re.search(r'(?:Resoluci[oó]n[- ]|RESOL |Res\. Ex\. N° )(\d+)', link or '')
     res = int(m[1]) if m else None
     res_inferida = False
@@ -256,6 +299,7 @@ for i, r in enumerate(ws.iter_rows(min_row=5, max_row=63, values_only=True)):
     st = strip_acc(estado).upper()
     if st.startswith('SELECCION'): cat = 'sel'          # incluye «SELECCIONADOS - ANTERIOR RECHAZADOS»
     elif 'ELIMINADO' in st: cat = 'eliminado'
+    elif 'ESPERA' in st: cat = 'esp'                    # «LISTA DE ESPERA» (Res. 1991)
     else: cat = 'no_sel'
     ev19.append(dict(i=i, empresa=empresa, nombre=nombre, estado_raw=re.sub(r'\s+', ' ', estado.strip()), com_raw=com.strip(),
                      viv=int(cant), res=res, res_col=nres, fecha=d, cat=cat, link=link, res_inferida=res_inferida,
@@ -271,11 +315,15 @@ for e in ev19:
         key = norm(disp)
         refcode = code
     else:
-        disp, refcode = NAME2PROJ[n]
+        if n in NAME2PROJ: disp, refcode = NAME2PROJ[n]
+        else:
+            disp, refcode = tcase(e['nombre']), None
+            aviso(f'Proyecto nuevo «{disp}» ({e["com_raw"]}, Res. {e["res"]}): no está en la tabla de códigos del generador; se muestra sin código ni correcciones oficiales.')
         key = norm(disp)
-    if key == 'ESTACION GRANEROS': refcode = 195842
     e['key'] = key
     p = proj19.setdefault(key, dict(key=key, nombre=disp, codigo=refcode, eventos=[]))
+    if refcode and e['fecha'] and (p.get('_f') is None or e['fecha'] >= p['_f']):
+        p['codigo'] = refcode; p['_f'] = e['fecha']      # el código de proyecto cambia entre llamados: vale el de la resolución más reciente
     p['eventos'].append(e)
 
 CORR = []
@@ -283,6 +331,9 @@ out19 = []
 for key, p in proj19.items():
     evs = sorted(p['eventos'], key=lambda e: (e['fecha'], e['i']))
     last = evs[-1]
+    # una «lista de espera» no quita una selección anterior: el proyecto sigue contando como seleccionado hasta que otra resolución diga lo contrario
+    if last['cat'] == 'esp' and len(evs) > 1 and evs[-2]['cat'] == 'sel':
+        last = evs[-2]
     cod = p['codigo']
     # el código oficial del último evento conocido
     off = OFICIAL.get(cod)
@@ -311,21 +362,29 @@ for key, p in proj19.items():
             det = 'Selección por reclamación acogida'
         elif e['eximido'] and e['cat'] == 'sel':
             det = 'Seleccionado con exención de requisitos'
-        tl.append(dict(fecha=iso(e['fecha']), res=e['res'], estado={'sel': 'Seleccionado', 'no_sel': 'No seleccionado', 'eliminado': 'Eliminado de la selección'}[e['cat']],
+        elif e['cat'] == 'esp':
+            det = 'Quedó en la lista de espera del llamado especial 2026; todavía no está seleccionado.'
+        if e['res'] == 1991 and cod in P1991 and e['cat'] in ('sel', 'esp'):
+            det = (det + ' ' if det else '') + f"Puntaje final {P1991[cod][0]}."
+        tl.append(dict(fecha=iso(e['fecha']), res=e['res'], estado={'sel': 'Seleccionado', 'no_sel': 'No seleccionado', 'esp': 'Lista de espera', 'eliminado': 'Eliminado de la selección'}[e['cat']],
                        viv=e['viv'], detalle=det, inferida=e['res_inferida']))
     sel_evs = [e for e in evs if e['cat'] == 'sel']
     out19.append(dict(
         id=key.lower().replace(' ', '-'), nombre=nombre, comuna=com_, entidad=ent_, viviendas=viv_, codigo=cod,
-        estado={'sel': 'Seleccionado', 'no_sel': 'No seleccionado', 'eliminado': 'Eliminado de la selección'}[last['cat']],
+        estado={'sel': 'Seleccionado', 'no_sel': 'No seleccionado', 'esp': 'Lista de espera', 'eliminado': 'Eliminado de la selección'}[last['cat']],
         cat=last['cat'], res=last['res'], fecha=iso(last['fecha']),
         anio_sel=(sel_evs[-1]['fecha'].year if (last['cat'] == 'sel' and sel_evs) else None),
         eximido=any(e['eximido'] for e in evs if e['cat'] == 'sel'), timeline=tl))
 out19.sort(key=lambda x: (x['cat'] != 'sel', x['comuna'], x['nombre']))
 
 # ---- llamado (año) de las resoluciones de tu base
-LLAMADO = {1420: 2024, 1592: 2024, 1967: 2024, 115: 2024, 1728: 2025, 426: 2025, 626: 2025}
+LLAMADO = {1420: 2024, 1592: 2024, 1967: 2024, 115: 2024, 1728: 2025, 426: 2025, 626: 2025, 1991: 2026}
 for p in out19:
-    p['llamado'] = LLAMADO[p['res']]; p['hist'] = False
+    p['llamado'] = LLAMADO.get(p['res']) or int(p['fecha'][:4]); p['hist'] = False
+    if p['res'] not in LLAMADO: aviso(f"La resolución {p['res']} no está en la tabla de llamados del generador; para «{p['nombre']}» uso el año de la resolución ({p['llamado']}).")
+    nk_ = norm(p['nombre'])
+    if nk_ in EXEN1991 and any(e['res'] == 1991 and e['estado'] == 'Seleccionado' for e in p['timeline']): p['nota'] = EXEN1991[nk_]
+    if nk_ in NOTA1991: p['nota'] = NOTA1991[nk_]
 
 # ---- proyectos de llamados anteriores (2021-2023) que no estaban en la base
 # Fuente: nóminas oficiales MINVU (Res. 1519/2022, Res. 1761/2023 y 2064/2023, nómina post-apelaciones 2021).
