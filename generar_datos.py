@@ -499,7 +499,7 @@ RES.update({1519:M+'2019/05/Resolucion-1519-EXENTA_14-NOV-2022.pdf',
  1761:M+'2026/03/Nominas-para-seleccion-2023-Res-1761.pdf',
  2064:M+'2026/03/Resex-2064-2023-D.O-18-12-2023.pdf',
  'N2021':M+'2021/03/Nominas-Llamado-Nacional-2021-DS-19-Post-Apelaciones.pdf',
- 1991:'resoluciones/Res-Ex-1991-DS19-2026.pdf'})  # PDF propio en el repositorio (carpeta resoluciones)
+ 1991:'Res-Ex-1991-DS19-2026.pdf'})  # PDF propio en el repositorio (carpeta resoluciones)
 # --- DS49: resoluciones de selección con PDF oficial verificado
 U49={763:'2024/03/R-763.pdf',1138:'2024/03/R-1138.pdf',1450:'2024/03/R-1450.pdf',1601:'2024/03/R.-1601.pdf',2024:'2024/03/R-2024.pdf',
  272:'2024/03/R-272.pdf',248:'2024/03/R.-248.pdf',1209:'2025/03/R.-1209.pdf',1210:'2025/03/R.-1210.pdf',1568:'2025/03/R.-1568.pdf',
